@@ -1,0 +1,15 @@
+@import "tailwindcss";
+:root {
+  --pink-milk: #fff1f7;
+  --pink-soft: #ffd6e8;
+  --pink-blush: #ffb7d5;
+  --pink-rose: #ff8fc3;
+  --pink-hot-soft: #ff6fb1;
+
+  --pink-lilac: #f3d9ff;
+  --pink-peach: #ffe1d6;
+
+  --white-warm: #fffafa;
+  --gray-soft: #b8a9b2;
+  --gray-muted: #8f7f88;
+}
